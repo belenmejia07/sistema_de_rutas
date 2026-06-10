@@ -1,0 +1,1 @@
+1|Valle de la luna|2|El alto|20|30|Automovilistico|0|Asfalto|Baja|Activo
