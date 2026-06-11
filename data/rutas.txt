@@ -1,1 +1,5 @@
 1|Valle de la luna - El alto|Activo|30|Asfalto|Baja|Automovilistico|1,2
+2|El alto - Isla del sol|Activo|140|Mixto|Media|Mixto|2,1,5
+3|EL alto - Parque nacional madidi|Activo|580|Multimodal|Media|Mixto|2,1,6,7,8,9
+4|El alto - Biocentro guembe|Activo|500|Terrestre|Baja|Automovilistico|2,1,6,7,8
+5|Salar de uyuni - El alto|Activo|160|Asfalto|Baja|Automovilistico|4,1,2

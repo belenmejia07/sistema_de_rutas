@@ -8,7 +8,7 @@ class Conexion {
 private:
     int    idOrigen;
     int    idDestino;
-    float  distanciaKm;   // distancia real entre los lugares
+    float  distanciaKm;   
     float  costo;
     string accesibilidad;
     bool   dirigida;

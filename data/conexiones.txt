@@ -1,1 +1,7 @@
 1|Valle de la luna|2|El alto|20|30|Automovilistico|0|Asfalto|Baja|Activo
+1|Valle de la luna|4|Salar de uyuni|545|100|Terrestre|0|Asfalto|Baja|Activo
+1|Valle de la luna|5|Isla del sol|155|60|Multimodal |0|Mixto|Baja|Activo
+1|Valle de la luna|6|Parque nacional Toro Toro|719|100|Terrestre|0|Asfalto|baja|Activo
+6|Parque nacional Toro Toro|7|Fuerte de samaipata|610|120|Terrestre|0|Asfalto|Media|Activo
+7|Fuerte de samaipata|8|Biocentro guembe|130|60|Terrestre|0|Asfalto|Baja|Activo
+8|Biocentro guembe|9|Parque nacional madidi|400|50|Terrestre|0|Asfalto|Baja|Activo

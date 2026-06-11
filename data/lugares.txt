@@ -1,3 +1,9 @@
 1|Valle de la luna|Turistico|3200|Alta|Media|Manana y tarde|30|Activo
 2|El alto|Turistico|4000|Alta|Media|Todo el dia|0|Activo
 3|Tiwanaku|Turistico|3800|Alta|Media|Manana y tarde|30|Activo
+4|Salar de uyuni|Turistico|3663|Alta|Media|Todo el dia|30|Activo
+5|Isla del sol|Turistico|4000|Alta|Media|Todo el dia|20|Activo
+6|Parque nacional Toro Toro|Turistico|2000|Media|Media|Manana y tarde|50|Activo
+7|Fuerte de samaipata|Turistico|1950|Alta|Media|Manana y tarde|20|Activo
+8|Biocentro guembe|Turistico|375|Alta|Alta|Manana y tarde|90|Activo
+9|Parque nacional madidi|Turistico|5700|Media|Alta|Todo el dia|30|Activo
